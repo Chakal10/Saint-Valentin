@@ -1,0 +1,877 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: linear-gradient(135deg, rgba(255, 20, 147, 0.9) 0%, rgba(255, 105, 180, 0.95) 100%), 
+                      url('../Img/2955080510da8d9371ca1b27a88afd5d.jpg');
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Navigation */
+.navbar {
+    background: rgba(255, 105, 180, 0.95);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 2em;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+    font-size: 1.1em;
+}
+
+.nav-menu a:hover {
+    color: #fff;
+    text-shadow: 0 0 8px rgba(255,255,255,0.8);
+    transform: scale(1.1);
+}
+
+.nav-link-special {
+    background: linear-gradient(135deg, #ffd700 0%, #ffb300 100%);
+    color: #333 !important;
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    animation: glow 2s ease-in-out infinite;
+}
+
+.nav-link-special:hover {
+    transform: scale(1.12);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+/* Section Héro */
+.hero {
+    position: relative;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.hearts-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.heart {
+    position: absolute;
+    font-size: 80px;
+    opacity: 0.3;
+    animation: float 6s infinite;
+}
+
+.heart1 {
+    left: 10%;
+    top: 20%;
+    animation-delay: 0s;
+}
+
+.heart2 {
+    right: 15%;
+    top: 30%;
+    animation-delay: 1s;
+}
+
+.heart3 {
+    left: 20%;
+    bottom: 20%;
+    animation-delay: 2s;
+}
+
+.heart4 {
+    right: 20%;
+    bottom: 15%;
+    animation-delay: 1.5s;
+}
+
+.heart5 {
+    left: 50%;
+    top: 10%;
+    animation-delay: 2.5s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px) scale(1);
+    }
+    50% {
+        transform: translateY(-30px) scale(1.1);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 5px rgba(255, 20, 147, 0.5);
+    }
+    50% {
+        box-shadow: 0 0 20px rgba(255, 20, 147, 0.9);
+    }
+}
+
+@keyframes shine {
+    0% {
+        left: -100%;
+    }
+    100% {
+        left: 100%;
+    }
+}
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes rotate360 {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes heartBeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    25% {
+        transform: scale(1.3);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes flip {
+    0% {
+        transform: rotateY(0deg);
+    }
+    100% {
+        transform: rotateY(180deg);
+    }
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes float-particle {
+    0% {
+        opacity: 1;
+        transform: translateY(0px) translateX(0px) scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-100px) translateX(30px) scale(0);
+    }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.main-title {
+    font-size: 4em;
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero-subtitle {
+    font-size: 1.8em;
+    color: #fff;
+    margin-bottom: 40px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+    color: white;
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.2em;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.btn-primary:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.3);
+}
+
+.glow-btn {
+    animation: glow 2s ease-in-out infinite;
+}
+
+/* Galerie */
+.gallery {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 40px 20px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 20px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.gallery h2 {
+    text-align: center;
+    font-size: 2.5em;
+    color: #ff1493;
+    margin-bottom: 50px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.gallery-item {
+    perspective: 1000px;
+}
+
+.gallery-card {
+    background: linear-gradient(135deg, #ffe0ec 0%, #fff0f5 100%);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s;
+    cursor: pointer;
+    border: 2px solid #ffb6d9;
+}
+
+.gallery-card.pulse {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.gallery-card:hover {
+    transform: translateY(-10px) rotateZ(2deg);
+    box-shadow: 0 15px 30px rgba(255, 105, 180, 0.3);
+    border-color: #ff1493;
+}
+
+.emoji {
+    font-size: 4em;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.big-emoji {
+    animation: heartBeat 1s ease-in-out infinite;
+}
+
+.gallery-card h3 {
+    color: #ff1493;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+.gallery-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Messages */
+.messages {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 40px 20px;
+}
+
+.messages h2 {
+    text-align: center;
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 50px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.messages-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.message-form {
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.message-form input,
+.message-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 2px solid #ffb6d9;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1em;
+    transition: all 0.3s;
+}
+
+.message-form input:focus,
+.message-form textarea:focus {
+    outline: none;
+    border-color: #ff1493;
+    box-shadow: 0 0 8px rgba(255, 20, 147, 0.3);
+}
+
+.citations-rapides {
+    background: linear-gradient(135deg, #ffe0ec 0%, #fff0f5 100%);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border-left: 5px solid #ff1493;
+}
+
+.label-citations {
+    color: #ff1493;
+    font-weight: bold;
+    margin-bottom: 12px;
+    font-size: 0.95em;
+}
+
+.citation-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.btn-citation {
+    background: linear-gradient(135deg, #ffe0ec 0%, #ffb6d9 100%);
+    color: #ff1493;
+    border: 2px solid #ff1493;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9em;
+    transition: all 0.3s;
+    font-family: inherit;
+}
+
+.btn-citation:hover {
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(255, 20, 147, 0.3);
+}
+
+.btn-send {
+    width: 100%;
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 1.1em;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.btn-send:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.messages-list {
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.messages-list h3 {
+    color: #ff1493;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+.private-messages-section {
+    background: linear-gradient(135deg, #fff0f5 0%, #ffe0ec 100%);
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid #ff1493;
+}
+
+.info-text {
+    color: #ff1493;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-size: 1em;
+}
+
+.private-access-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.private-access-form input {
+    padding: 12px 15px;
+    border: 2px solid #ffb6d9;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    max-width: 200px;
+    transition: all 0.3s;
+}
+
+.private-access-form input:focus {
+    outline: none;
+    border-color: #ff1493;
+    box-shadow: 0 0 8px rgba(255, 20, 147, 0.3);
+}
+
+.btn-access {
+    background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+    transition: all 0.3s;
+    white-space: nowrap;
+}
+
+.btn-access:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(255, 20, 147, 0.3);
+}
+
+.btn-access:active {
+    transform: scale(0.98);
+}
+
+.messages-display {
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.message-item {
+    background: linear-gradient(135deg, #ffe0ec 0%, #fff0f5 100%);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #ff1493;
+}
+
+.message-item p {
+    color: #333;
+    margin: 8px 0;
+}
+
+.message-text {
+    font-style: italic;
+    color: #555 !important;
+    margin: 10px 0 !important;
+}
+
+.message-date {
+    font-size: 0.85em;
+    color: #999;
+}
+
+/* Contact */
+.contact {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 40px 20px;
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 50px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.contact-box {
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    transition: all 0.3s;
+}
+
+.contact-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.2);
+}
+
+.contact-box h3 {
+    color: #ff1493;
+    margin-bottom: 10px;
+    font-size: 1.3em;
+}
+
+.contact-box p {
+    color: #666;
+    font-size: 1.1em;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: white;
+    margin-top: 60px;
+    padding: 30px 20px;
+    font-size: 1em;
+    background: rgba(0,0,0,0.2);
+    border-radius: 15px;
+}
+
+.social-links {
+    margin-top: 15px;
+    font-size: 2em;
+    letter-spacing: 15px;
+}
+
+/* Confetti */
+#confetti-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    font-size: 2.5em;
+    color: white;
+    margin-bottom: 50px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    animation: slideInUp 0.8s ease;
+}
+
+.glow-text {
+    animation: glow 2s ease-in-out infinite;
+}
+
+/* Galerie de Couples */
+.couples-gallery {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 40px 20px;
+}
+
+.couples-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+/* Flip Card */
+.flip-card {
+    background-color: transparent;
+    width: 100%;
+    height: 350px;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.flip-card-front {
+    background-color: white;
+    color: black;
+}
+
+.flip-card-back {
+    background-color: rgba(255,255,255,0.95);
+    color: #333;
+    transform: rotateY(180deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.couple-image {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+}
+
+.couple-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.1) 50%, transparent 70%);
+    animation: shine 3s infinite;
+}
+
+.couple-emoji {
+    font-size: 5em;
+    position: relative;
+    z-index: 2;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+.couple-names {
+    color: white;
+    font-size: 1.5em;
+    font-weight: bold;
+    position: relative;
+    z-index: 2;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.couple-info {
+    text-align: center;
+}
+
+.couple-info h3 {
+    color: #ff1493;
+    font-size: 1.3em;
+    margin-bottom: 10px;
+}
+
+.couple-info p {
+    color: #666;
+    line-height: 1.6;
+    margin: 8px 0;
+}
+
+.duration {
+    font-weight: bold;
+    color: #ff69b4;
+}
+
+/* Citations Section */
+.quotes-section {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 40px 20px;
+}
+
+.quotes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.quote-card {
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+    border-left: 5px solid #ff1493;
+    transition: all 0.3s;
+    animation: slideInUp 0.8s ease;
+}
+
+.quote-card.fade-in {
+    animation: fade-in 1s ease;
+}
+
+.quote-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 32px rgba(255, 20, 147, 0.3);
+}
+
+.quote-text {
+    font-size: 1.2em;
+    color: #333;
+    font-style: italic;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+.quote-author {
+    color: #ff1493;
+    font-weight: bold;
+    text-align: right;
+}
+
+/* Particles */
+.particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.particle {
+    position: absolute;
+    pointer-events: none;
+    animation: float-particle 3s ease-out forwards;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .logo {
+        font-size: 1.5em;
+    }
+    
+    .nav-menu {
+        gap: 15px;
+        font-size: 0.9em;
+    }
+    
+    .main-title {
+        font-size: 2.5em;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.3em;
+    }
+    
+    .messages-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .citation-buttons {
+        grid-template-columns: 1fr;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .couples-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .flip-card {
+        height: 300px;
+    }
+    
+    .quotes-container {
+        grid-template-columns: 1fr;
+    }
+}

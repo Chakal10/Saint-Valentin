@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Assete/CSS/styllle.css">
+    <title>💕 Saint Valentin - L'Amour en Partage 💕</title>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">💕 Saint Valentin</h1>
+            <ul class="nav-menu">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#galerie">Galerie</a></li>
+                <li><a href="#couples">Couples</a></li>
+                <li><a href="#citations">Citations</a></li>
+                <li><a href="#messages">Messages</a></li>
+                <li><a href="cadre-valentin.html" class="nav-link-special">✨ Créer un Cadre ✨</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section Héro -->
+    <section id="accueil" class="hero">
+        <div class="hearts-bg">
+            <div class="heart heart1">💕</div>
+            <div class="heart heart2">💖</div>
+            <div class="heart heart3">❤️</div>
+            <div class="heart heart4">💗</div>
+            <div class="heart heart5">💝</div>
+        </div>
+        <div class="particles"></div>
+        <div class="hero-content">
+            <h1 class="main-title">Joyeuse Saint-Valentin</h1>
+            <p class="hero-subtitle">Célébrez l'amour avec ceux qui vous sont chers</p>
+            <button class="btn-primary glow-btn" onclick="document.getElementById('messages').scrollIntoView({behavior: 'smooth'})">
+                💌 Envoyer un Message d'Amour
+            </button>
+        </div>
+    </section>
+
+    <!-- Section Galerie -->
+    <section id="galerie" class="gallery">
+        <h2 class="section-title">Moments de Tendresse</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <div class="gallery-card pulse">
+                    <span class="emoji big-emoji">💑</span>
+                    <h3>Ensemble</h3>
+                    <p>Partager chaque moment avec celui ou celle qu'on aime</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-card pulse">
+                    <span class="emoji big-emoji">🌹</span>
+                    <h3>Roses Rouges</h3>
+                    <p>Le symbole éternel de la passion et de l'amour</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-card pulse">
+                    <span class="emoji big-emoji">💍</span>
+                    <h3>L'Engagement</h3>
+                    <p>Une promesse de rester ensemble pour la vie</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-card pulse">
+                    <span class="emoji big-emoji">🍷</span>
+                    <h3>Moments Spéciaux</h3>
+                    <p>Créer des souvenirs inoubliables ensemble</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-card pulse">
+                    <span class="emoji big-emoji">🎁</span>
+                    <h3>Cadeaux du Cœur</h3>
+                    <p>Exprimer son amour par des présents sincères</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <div class="gallery-card pulse">
+                    <span class="emoji big-emoji">💌</span>
+                    <h3>Mots Doux</h3>
+                    <p>Les plus belles paroles naissent du cœur</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Galerie de Couples -->
+    <section id="couples" class="couples-gallery">
+        <h2 class="section-title glow-text">💑 Histoires d'Amour 💑</h2>
+        <div class="couples-grid">
+            <!-- Couple 1 -->
+            <div class="couple-card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="couple-image" style="background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);">
+                            
+                            <img src="Assete/Img/0b5bc8be3a5a033f9ac8ad9912d8b503.jpg" alt="" class="couple-image">
+                            <p class="couple-names">Marc & Sophie</p>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="couple-info">
+                            <h3>Marc & Sophie</h3>
+                            <p>"Ensemble depuis 10 ans, chaque jour est une nouvelle aventure. 💕"</p>
+                            <p class="duration">Années ensemble: 10</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Couple 2 -->
+            <div class="couple-card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="couple-image" style="background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);">
+                            <img src="Assete/Img/23e01070d3c7e9978f9817442a9f3a83.jpg" alt="" class="couple-image">
+                            <!-- <span class="couple-emoji">👩‍🤝‍👩</span> -->
+                            <p class="couple-names">Abel & Clara</p>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="couple-info">
+                            <h3>Abel & Clara</h3>
+                            <p>"L'amour n'a pas de genre, il a juste un cœur. 💖"</p>
+                            <p class="duration">Années ensemble: 7</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Couple 3 -->
+            <div class="couple-card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="couple-image" style="background: linear-gradient(135deg, #ffa5d7 0%, #ff1493 100%);">
+                            <img src="Assete/Img/2955080510da8d9371ca1b27a88afd5d.jpg" alt="" class="couple-image">
+                            <p class="couple-names">Esther & Thomas</p>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="couple-info">
+                            <h3>Esther & Thomas</h3>
+                            <p>"Tu es mon âme sœur, mon complice, mon amour éternel. ❤️"</p>
+                            <p class="duration">Années ensemble: 5</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Couple 4 -->
+            <div class="couple-card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="couple-image" style="background: linear-gradient(135deg, #ff4758 0%, #ff6b9d 100%);">
+                            <img src="Assete/Img/51f00563d4f8e1b7644a034cd00f3a73.jpg" alt="" class="couple-image">
+                            <p class="couple-names">David & Fortuna</p>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="couple-info">
+                            <h3>David & Fortnuna</h3>
+                            <p>"L'amour est la plus belle des aventures à deux. 💗"</p>
+                            <p class="duration">Années ensemble: 8</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Couple 5 -->
+            <div class="couple-card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="couple-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6b6b 100%);">
+                            <img src="Assete/Img/8d651d35a8fbb46d0681c1ac71daa078.jpg" alt="" class="couple-image">
+                            <p class="couple-names">Emma & Lucas</p>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="couple-info">
+                            <h3>Ansima & Lucas</h3>
+                            <p>"Avec toi, je suis chez moi, peu importe où nous sommes. 💝"</p>
+                            <p class="duration">Années ensemble: 6</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Couple 6 -->
+            <div class="couple-card flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="couple-image" style="background: linear-gradient(135deg, #ff6348 0%, #ff4757 100%);">
+                            <img src="Assete/Img/Screenshot_20260213-164720.jpg" alt="" class="couple-image">
+                            <p class="couple-names">Elise & Nathan</p>
+                        </div>
+                    </div>
+                    <div class="flip-card-back">
+                        <div class="couple-info">
+                            <h3>Elise & Nathan</h3>
+                            <p>"Chaque jour avec toi est un cadeau précieux. 💕"</p>
+                            <p class="duration">Années ensemble: 4</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Citations -->
+    <section id="citations" class="quotes-section">
+        <h2 class="section-title glow-text">✨ Paroles de Cœur ✨</h2>
+        <div class="quotes-container">
+            <div class="quote-card fade-in">
+                <p class="quote-text">"L'amour ce n'est pas se regarder l'un l'autre, c'est regarder ensemble dans la même direction."</p>
+                <p class="quote-author">— Antoine de Saint-Exupéry</p>
+            </div>
+            <div class="quote-card fade-in">
+                <p class="quote-text">"Le cœur a ses raisons que la raison ne connaît point."</p>
+                <p class="quote-author">— Blaise Pascal</p>
+            </div>
+            <div class="quote-card fade-in">
+                <p class="quote-text">"Aimer, c'est trouver en quelqu'un d'autre le reflet de sa propre rêve."</p>
+                <p class="quote-author">— David Grayson</p>
+            </div>
+            <div class="quote-card fade-in">
+                <p class="quote-text">"Tu seras toujours la personne avec qui j'aimerais partir dans une aventure."</p>
+                <p class="quote-author">— Walt Disney</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Messages -->
+    <section id="messages" class="messages">
+        <h2>✨ Envoyez un Message d'Amour sur WhatsApp ✨</h2>
+        <div class="messages-container">
+            <form class="message-form" id="formMessage">
+                <div class="form-row">
+                    <input type="text" id="nomSender" placeholder="Votre nom" required>
+                    <input type="text" id="nomReceveur" placeholder="Nom de la personne chérie" required>
+                </div>
+                
+                <input type="tel" id="telephoneReceveur" placeholder="Numéro WhatsApp de votre chéri(e) (ex: +243 123 456 789)" required>
+                
+                <textarea id="messageText" placeholder="Écrivez votre message d'amour..." rows="5" required></textarea>
+                
+                <div class="citations-rapides">
+                    <p class="label-citations">📌 Ajouter une citation rapide :</p>
+                    <div class="citation-buttons">
+                        <button type="button" class="btn-citation" onclick="ajouterCitation('Je t\'aime de tout mon cœur')">
+                            Je t'aime 💕
+                        </button>
+                        <button type="button" class="btn-citation" onclick="ajouterCitation('Tu es mon grand amour')">
+                            Grand Amour 💖
+                        </button>
+                        <button type="button" class="btn-citation" onclick="ajouterCitation('Happy Valentine')">
+                            Happy Valentine ✨
+                        </button>
+                        <button type="button" class="btn-citation" onclick="ajouterCitation('Tu fais de ma vie un compte de fées')">
+                            Rêve 🌹
+                        </button>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn-send">📤 Envoyer sur WhatsApp 💌</button>
+            </form>
+            
+            <div class="messages-list">
+                <h3>� Voir Vos Messages Privés</h3>
+                <div class="private-messages-section">
+                    <p class="info-text">✨ Entrez le code secret partagé avec votre chéri(e) pour voir vos messages privés ✨</p>
+                    <div class="private-access-form">
+                        <input type="text" id="codeAcces" placeholder="Entrez le code secret" maxlength="6">
+                        <button type="button" id="btnAccesMessages" class="btn-access">🔓 Accéder aux Messages</button>
+                    </div>
+                    <div id="messagesDisplay" class="messages-display" style="display:none;">
+                    </div>
+                    <div id="noMessagesInfo" style="text-align: center; padding: 30px; display: none;">
+                        <p>📭 Aucun message trouvé avec ce code</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <h2>Restez Connectés</h2>
+        <div class="contact-container">
+            <div class="contact-box">
+                <h3>📧 Email</h3>
+                <p>fbuduge@gmail.com</p>
+            </div>
+            <div class="contact-box">
+                <h3>📱 Téléphone</h3>
+                <p>+243976790110</p>
+            </div>
+            <div class="contact-box">
+                <h3>📍 Localisation</h3>
+                <p>Partout où l'amour existe 💕</p>
+            </div>
+            <div class="contact-box">
+                <h3>🎵 Playlist</h3>
+                <p>Écoutez nos chansons d'amour favorites</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Confettis de Cœurs Tombants -->
+    <div id="confetti-container"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Saint Valentin - Célébrez l'Amour | Created by Flory-bert Chakal 💕</p>
+        <div class="social-links">
+            <span>❤️</span>
+            <span>💕</span>
+            <span>💖</span>
+        </div>
+    </footer>
+
+    <script src="Assete/Js/maim.js"></script>
+</body>
+</html>

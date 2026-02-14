@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Assete/CSS/styllle-cadre.css">
+    <title>💕 Créer Votre Cadre Saint-Valentin 💕</title>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">💕 Cadre Valentin</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">← Retour</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Section Principale -->
+    <section class="container-main">
+        <div class="content-wrapper">
+            <!-- Formulaire -->
+            <div class="form-section">
+                <h1 class="title glow-text">Créez Votre Cadre d'Amour</h1>
+                <p class="subtitle"><strong>💑Entrez le nom de votre chéri(e) et sa photo pour créer un magnifique cadre</strong></p>
+                
+                <form id="cadreForm" class="form-group">
+                    <div class="input-wrapper">
+                        <label for="nomCherie">👤 Nom de votre chéri(e) :</label>
+                        <input 
+                            type="text" 
+                            id="nomCherie" 
+                            placeholder="Ex: Sophie, Marie, Jean, etc." 
+                            required
+                            class="input-field"
+                        >
+                    </div>
+
+                    <div class="input-wrapper">
+                        <label for="photoInput">📸 Charger une photo :</label>
+                        <div class="file-input-wrapper">
+                            <input 
+                                type="file" 
+                                id="photoInput" 
+                                accept="image/*" 
+                                required
+                                class="file-input"
+                            >
+                            <span class="file-label">Cliquez ou glissez une photo ici</span>
+                        </div>
+                    </div>
+
+                    <div class="input-wrapper">
+                        <label for="couleurCoeur">🎨 Couleur du cadre :</label>
+                        <div class="color-options">
+                            <input type="radio" name="couleur" value="rose" id="rose" checked>
+                            <label for="rose" class="color-label" style="background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);"></label>
+
+                            <input type="radio" name="couleur" value="rouge" id="rouge">
+                            <label for="rouge" class="color-label" style="background: linear-gradient(135deg, #ff1744 0%, #d32f2f 100%);"></label>
+
+                            <input type="radio" name="couleur" value="pourpre" id="pourpre">
+                            <label for="pourpre" class="color-label" style="background: linear-gradient(135deg, #9c27b0 0%, #6a1b9a 100%);"></label>
+
+                            <input type="radio" name="couleur" value="or" id="or">
+                            <label for="or" class="color-label" style="background: linear-gradient(135deg, #ffd700 0%, #ffb300 100%);"></label>
+
+                            <input type="radio" name="couleur" value="cyan" id="cyan">
+                            <label for="cyan" class="color-label" style="background: linear-gradient(135deg, #00bcd4 0%, #0097a7 100%);"></label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-generer glow-btn">
+                        ✨ Générer Mon Cadre ✨
+                    </button>
+                </form>
+            </div>
+
+            <!-- Aperçu du Cadre -->
+            <div class="preview-section">
+                <h2>Aperçu</h2>
+                <div class="canvas-container">
+                    <canvas id="cadreCanvas" width="500" height="600"></canvas>
+                </div>
+
+                <div class="buttons-group">
+                    <button id="btnTelecharger" class="btn-action btn-download" style="display:none;">
+                        📥 Télécharger
+                    </button>
+                    <button id="btnPartager" class="btn-action btn-share" style="display:none;">
+                        📤 Partager
+                    </button>
+                    <button id="btnCopier" class="btn-action btn-copy" style="display:none;" title="Copier l'image">
+                        📋 Copier
+                    </button>
+                </div>
+
+                <div id="messagePartage" class="message-partage" style="display:none;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Style de l'utilisateur après partage -->
+    <style>
+        .partage-success {
+            animation: slideIn 0.5s ease;
+        }
+    </style>
+
+    <!-- Confetti Container -->
+    <div id="confetti-container"></div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Saint Valentin - Célébrez l'Amour | Created by Flory-bert Chakal 💕</p>
+    </footer>
+
+    <script src="Assete/Js/cadre-valentin.js"></script>
+</body>
+</html>
